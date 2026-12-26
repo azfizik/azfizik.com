@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Azfizik — fizika müəllimləri və şagirdləri üçün konspektlər, düsturlar, KSQ və BSQ materialları, virtual laboratoriya və elmi məqalələr.">
+<meta name="theme-color" content="#102b52">
+<title>AZFİZİK — Fizika hazırlığı və resursları</title>
+<style>
+:root{--navy:#102b52;--blue:#1769aa;--cyan:#20b8c7;--ink:#203047;--muted:#65758b;--paper:#f3f7fb;--white:#fff;--line:#e1e9f1;--gold:#ffca62}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{background:linear-gradient(120deg,#0c2141,#164d83 65%,#147c9a);color:white;position:relative;overflow:hidden}header:before,header:after{content:"";position:absolute;border:1px solid #ffffff22;border-radius:50%;width:360px;height:360px;right:-100px;top:-170px}header:after{width:230px;height:230px;right:90px;top:90px}.topbar{position:relative;z-index:1;display:flex;align-items:center;justify-content:space-between;padding:22px 0;border-bottom:1px solid #ffffff26}.brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:1.5px;font-size:25px}.atom{width:43px;height:43px;border:2px solid #9cecf0;border-radius:50%;display:grid;place-items:center;color:#9cecf0;font-size:24px}.brand small{display:block;font-size:10px;letter-spacing:2px;font-weight:500;color:#c8e7f3}.nav{display:flex;gap:22px;font-size:14px;color:#e4f3ff}.nav a:hover{color:var(--gold)}
+.hero{position:relative;z-index:1;padding:66px 0 72px;max-width:760px}.eyebrow{color:#a9eaf0;text-transform:uppercase;letter-spacing:2px;font-size:12px;font-weight:bold}.hero h1{font-size:clamp(34px,6vw,58px);line-height:1.08;margin:14px 0 18px;letter-spacing:-1px}.hero p{font-size:18px;color:#e2eff8;max-width:650px;margin:0 0 25px}.actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 21px;border-radius:9px;font-weight:700;font-size:14px;transition:.2s}.btn-primary{background:var(--gold);color:#26354a}.btn-primary:hover{transform:translateY(-2px);filter:brightness(1.04)}.btn-outline{border:1px solid #ffffff80;color:white}.btn-outline:hover{background:#ffffff16}
+.quote{margin-top:-22px;position:relative;z-index:2;background:white;border:1px solid var(--line);border-radius:13px;padding:20px 25px;box-shadow:0 10px 30px #17395c0d;text-align:center}.quote p{margin:0;color:#41536b;font-style:italic;font-size:16px}.quote strong{display:block;margin-top:7px;color:var(--blue);font-size:13px}
+main{padding:44px 0 65px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:22px}.section-head h2{margin:0;color:var(--navy);font-size:26px}.section-head p{margin:4px 0 0;color:var(--muted);font-size:14px}.all-link{color:var(--blue);font-weight:bold;font-size:14px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{background:white;border:1px solid var(--line);border-radius:13px;padding:22px;min-height:174px;transition:.2s;display:block}.card:hover{transform:translateY(-4px);box-shadow:0 12px 26px #193a5c12;border-color:#c5d8e9}.icon{width:43px;height:43px;border-radius:11px;background:#eaf5fb;display:grid;place-items:center;font-size:22px;margin-bottom:13px}.card h3{font-size:17px;margin:0 0 6px;color:var(--navy)}.card p{font-size:13px;color:var(--muted);margin:0}.card .more{display:inline-block;margin-top:13px;color:var(--blue);font-size:12px;font-weight:bold}
+.feature{margin-top:42px;background:linear-gradient(115deg,#e6f4fa,#f7fbff);border:1px solid #d5e9f2;border-radius:16px;padding:28px;display:grid;grid-template-columns:1.5fr 1fr;gap:20px;align-items:center}.feature h2{margin:0 0 8px;color:var(--navy);font-size:24px}.feature p{margin:0;color:#52677d;font-size:14px}.feature .btn{background:var(--blue);color:white;margin-top:17px}.formula{font-size:clamp(25px,4vw,40px);font-weight:bold;text-align:center;color:#1769aa;letter-spacing:2px}.formula small{display:block;font-size:12px;letter-spacing:1px;color:#68849b;font-weight:normal;margin-top:8px}
+.notice{margin-top:28px;background:white;border:1px solid var(--line);border-left:4px solid var(--cyan);border-radius:10px;padding:20px 22px}.notice h3{margin:0 0 5px;color:var(--navy);font-size:17px}.notice p{margin:0;color:var(--muted);font-size:14px}.notice a{color:var(--blue);font-weight:bold}
+footer{background:#0d2342;color:#d5e3f0;padding:30px 0}.foot{display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap}.foot strong{font-size:19px;letter-spacing:1px;color:white}.foot p{margin:4px 0 0;font-size:12px;color:#a9bfd2}.foot-links{display:flex;gap:18px;font-size:13px}.foot-links a:hover{color:var(--gold)}
+@media(max-width:760px){.nav{display:none}.hero{padding:52px 0 62px}.grid{grid-template-columns:repeat(2,1fr)}.feature{grid-template-columns:1fr}.formula{text-align:left}.section-head{align-items:start;flex-direction:column}}
+@media(max-width:480px){.grid{grid-template-columns:1fr}.card{min-height:auto}.quote{padding:17px}.hero p{font-size:16px}.topbar{padding:16px 0}.brand{font-size:22px}}
+</style>
+</head>
+<body>
+<header id="top">
+ <div class="wrap">
+  <div class="topbar">
+   <a class="brand" href="#top" aria-label="Azfizik ana səhifə"><span class="atom">⚛</span><span>AZFİZİK<small>FİZİKA • ELM • TƏHSİL</small></span></a>
+   <nav class="nav"><a href="#resurslar">Resurslar</a><a href="https://azfizik.blogspot.com/">Blog</a><a href="#haqqinda">Haqqında</a></nav>
+  </div>
+  <section class="hero">
+   <div class="eyebrow">Fizikanı öyrən • Kəşf et • Tətbiq et</div>
+   <h1>Fizika hazırlığı<br>və zəngin resurslar</h1>
+   <p>Müəllimlər və şagirdlər üçün fizika konspektləri, düsturlar, qiymətləndirmə materialları, virtual laboratoriyalar və maraqlı elmi izahlar bir ünvanda.</p>
+   <div class="actions"><a class="btn btn-primary" href="https://azfizik.blogspot.com/">Bloga daxil ol&nbsp; →</a><a class="btn btn-outline" href="#resurslar">Resursları kəşf et</a></div>
+  </section>
+ </div>
+</header>
+<div class="wrap"><div class="quote"><p>“Bir dönəm uğur qazanmaq üçün əziyyət çəkməsəniz, bir ömür uğursuzluğun əziyyətini çəkmiş olacaqsınız!”</p><strong>— Seyran Əliyev</strong></div></div>
+<main class="wrap">
+ <section id="resurslar">
+  <div class="section-head"><div><h2>Fizika resursları</h2><p>Öyrənmək və tədris prosesində istifadə etmək üçün faydalı materiallar.</p></div><a class="all-link" href="https://azfizik.blogspot.com/">Bütün resurslar →</a></div>
+  <div class="grid">
+   <a class="card" href="https://azfizik.blogspot.com/p/fizika-konspekt.html"><div class="icon">📘</div><h3>Fizika konspektləri</h3><p>Mövzular üzrə izahlar, əsas anlayışlar və dərs materialları.</p><span class="more">Baxış et →</span></a>
+   <a class="card" href="https://azfizik.blogspot.com/p/dusturlar-v-vahidlr.html"><div class="icon">∑</div><h3>Düsturlar və vahidlər</h3><p>Fiziki kəmiyyətlər, düsturlar və beynəlxalq vahidlər sistemi.</p><span class="more">Baxış et →</span></a>
+   <a class="card" href="https://azfizik.blogspot.com/2026/01/summativlr.html"><div class="icon">📝</div><h3>KSQ və BSQ materialları</h3><p>Siniflər üzrə summativ qiymətləndirmə tapşırıqları və variantlar.</p><span class="more">Baxış et →</span></a>
+   <a class="card" href="https://azfizik.blogspot.com/p/activ-simlyator.html"><div class="icon">🔬</div><h3>Virtual laboratoriya</h3><p>Fiziki hadisələri interaktiv simulyasiyalarla araşdırın.</p><span class="more">Laboratoriyaya keç →</span></a>
+   <a class="card" href="https://azfizik.blogspot.com/p/ylncli-fizika.html"><div class="icon">💡</div><h3>Əyləncəli fizika</h3><p>Gündəlik həyatda fiziki qanunların maraqlı və sadə izahı.</p><span class="more">Kəşf et →</span></a>
+   <a class="card" href="https://azfizik.blogspot.com/p/qrafikler.html"><div class="icon">📈</div><h3>Qrafiklər və çalışmalar</h3><p>Fiziki asılılıqların qrafik təsviri və mövzu materialları.</p><span class="more">Baxış et →</span></a>
+  </div>
+ </section>
+ <section class="feature" id="haqqinda">
+  <div><h2>Fizika sadəcə düstur deyil — kainatın dilidir.</h2><p>AZFİZİK müəllim və şagirdlərin fizikanı daha dərindən mənimsəməsinə, elmi düşüncənin və təcrübə bacarıqlarının inkişafına dəstək olmaq məqsədi daşıyır. Daha geniş materiallar və yenilənən paylaşımlar üçün əsas blogumuzu ziyarət edin.</p><a class="btn" href="https://azfizik.blogspot.com/">Azfizik bloguna keçid →</a></div>
+  <div class="formula">F = ma<small>Elmin gücü sual verməkdən başlayır</small></div>
+ </section>
+ <section class="notice">
+  <h3>Azfizik blogundan istifadə</h3>
+  <p>Ətraflı resurslar əsas blogda yerləşdirilir. İllik abunə və giriş qaydaları ilə tanış olmaq üçün <a href="https://azfizik.blogspot.com/">azfizik.blogspot.com</a> səhifəsinə keçin.</p>
+ </section>
+</main>
+<footer><div class="wrap foot"><div><strong>AZFİZİK</strong><p>Fizika • Elm • Təhsil</p></div><div class="foot-links"><a href="#top">Ana səhifə</a><a href="#resurslar">Resurslar</a><a href="https://azfizik.blogspot.com/">Əsas blog</a></div><p>© <span id="year">2026</span> AZFİZİK. Bütün hüquqlar qorunur.</p></div></footer>
+</body>
+</html>
